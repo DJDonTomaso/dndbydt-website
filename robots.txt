@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://djdontomaso.github.io/dndbydt-website/sitemap.xml
