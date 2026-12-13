@@ -1,1 +1,0 @@
-Upload index.html, style.css and the images folder together to the web root on one.com. Keep the directory structure. Version 0.2.
