@@ -5,3 +5,5 @@
 
 /* Match D&D by DT game typography. */
 :root{--font-display:"Cinzel",Georgia,serif;--font-serif:"EB Garamond",Georgia,serif}body{font-family:var(--font-serif)}h1,h2,h3,h4,.brand,nav,.button,.eyebrow,.roster,footer strong{font-family:var(--font-display)}h1,h2,h3,h4{letter-spacing:.04em;overflow-wrap:break-word}h1{font-size:clamp(34px,6vw,82px);max-width:100%}blockquote{font-family:var(--font-serif)}article p{font-size:17px}footer{font-size:14px}.gallery figcaption{font-size:15px}nav{flex-wrap:wrap}@media(max-width:760px){h1{font-size:clamp(30px,7vw,50px)}h2{font-size:clamp(28px,6vw,42px)}.brand{font-size:24px}}
+
+.brand img{display:block;width:76px;height:76px;object-fit:contain}.gallery img{background:#171915}.gallery a{display:block}.gallery a:focus-visible{outline-offset:3px}@media(max-width:760px){.brand img{width:58px;height:58px}}@media(max-width:380px){.gallery{grid-template-columns:1fr}}
